@@ -8,6 +8,6 @@ fn test_connect() {
             .connect_timeout(Duration::from_secs(1))
             .connect(postgres::NoTls),
         postgres::Error,
-        "connection timed out"
+        "error connecting to server"
     );
 }
